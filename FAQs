@@ -1,0 +1,176 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aurelia Residences is a limited collection of 285 bespoke residences at the heart of Bonifacio Global City, the fastest-growing central business district in the Philippines. It is one of the most coveted addresses in the country, offering extraordinary cosmopolitan skyline views and overlooking the lush greens of Manila Golf Club, Manila Polo Club, and Forbes Park."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What landmarks are near Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aurelia Residences enjoys a prime location in Bonifacio Global City with easy access to Central Square, The Fort Strip, Bonifacio High Street, Burgos Circle, and Uptown Mall. It is also conveniently connected to Manila Golf Club, Manila Polo Club, Makati, Forbes Park, Dasmariñas Village, NAIA, international schools, and major hospitals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many parking levels are there at Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The residential tower includes three basement parking levels and one ground-level parking area."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the lot size of Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The lot size of Aurelia Residences is approximately 9,118 square meters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many residential units are there at Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aurelia Residences has a total of 285 residential units."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many units are there on each floor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A typical floor has six units distributed across three wings. The West Wing contains 98 units, the East Wing contains 96 units, and the South Wing contains 91 units."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the floor area of a Three-Bedroom Deluxe unit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Three-Bedroom Deluxe unit measures approximately 240 to 242 square meters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the floor area of a Three-Bedroom Premier A unit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Three-Bedroom Premier A unit measures approximately 259 to 284 square meters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the floor area of a Three-Bedroom Premier B unit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Three-Bedroom Premier B unit measures approximately 271 to 293 square meters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the floor area of a Three-Bedroom Signature unit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A typical Three-Bedroom Signature unit measures approximately 335 to 339 square meters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the units have balconies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. All residential units from Level 3 and above include balconies."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are the amenities located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The clubhouse and amenities floor are located on Levels 1 and 2 of Aurelia Residences."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What amenities are available at Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Residents enjoy indoor lounge areas, a fully equipped gym, adult and children's swimming pools with lounge areas, an indoor function room with covered terrace, barbeque terrace, indoor and outdoor children's play areas, luxury home cinema, jacuzzi and sauna rooms, male and female changing rooms, billiards and game room, green lawn, jogging path, and a pet garden. Building features include 100% backup power, dedicated parking slots, dedicated mail rooms, fiber optic backbone, private lift lobbies, and dedicated high-speed lifts. Security and services include a gated perimeter, 24-hour security, concierge services, CCTV monitoring, RFID vehicle access, centralized fire protection systems, and electronic vehicle charging points."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the requirements to reserve a unit at Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To reserve a unit, buyers must pay a reservation fee of PHP 1,000,000, sign the Reservation Agreement, and complete the Buyer Information Sheet. Buyers reserving a parking slot must also pay a PHP 50,000 reservation fee. The down payment is due 30 days after reservation, and post-dated checks are required for all payment schemes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the reservation fee refundable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The reservation fee is deductible from the down payment but is non-refundable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do buyers receive their own title for their unit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A Condominium Certificate of Title is issued for each residential unit and separately for each parking slot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What handover provisions are included with the units?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Units include private lift lobbies, engineered oak wood flooring, European porcelain tiles, quartz stone countertops, premium European wardrobe systems, Toto bathroom fixtures or equivalent, premium kitchen appliances, induction and gas cooktops, integrated refrigerators and freezers, wine fridge, dishwasher, laundry appliances, VRV air-conditioning system, double-glazed integrated glass units, and double-glazed low-E façade systems."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is the developer of Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aurelia Residences is developed by Shang Robinsons Properties, Inc., a joint venture between Shang Properties, Inc. and Robinsons Land Corporation. Their portfolio includes luxury developments such as The Shang Grand Tower, Shang Salcedo Place, One Shangri-La Place, Shang Residences at Wack Wack, Horizon Homes at Shangri-La at the Fort, and The Residences at The Westin Manila Sonata Place."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who designed Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The design team includes Skidmore Owings & Merrill, LLP as Conceptual Architect, Rchitects, Inc. as Architect of Record, FM Architettura D’Interni as Conceptual Interior Designer, Urbis Limited as Conceptual Landscape Designer, The Lightbox Pte. Ltd. as Conceptual Lighting Designer, M.A. Alix & Partners as Electrical Engineer, Sy² Associates, Inc. as Structural Consultant, Meinhardt Philippines, Inc. as Mechanical and Plumbing Engineering Consultant, and ALT Cladding, Inc. as Façade Engineer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is the delivery or turnover date of the units?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The target delivery and turnover date for Aurelia Residences units is October 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can interested buyers contact Aurelia Residences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Interested buyers may contact Aurelia Residences through (+632) 8 AURELIA (8287-3542), email sales@aureliaresidences.com, or visit www.aureliaresidences.com. The Show Suite and Sales Office are located at 4th Avenue corner Rizal Drive, Bonifacio Global City, Taguig, Philippines. Sales booths are also available at Shangri-La at the Fort in Taguig and Shangri-La Makati."
+      }
+    }
+  ]
+}
+</script>
